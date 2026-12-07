@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recife Resgate Reboque | Reboque 24 horas no Pina, Recife</title>
+<meta name="description" content="Reboque em prancha, 24 horas, saindo do Pina, Recife. Carros, empilhadeiras, equipamentos e cargas fora do comum. (81) 99654-8254.">
+<meta name="theme-color" content="#eceef0">
+<link rel="icon" href="img/logo.webp">
+<style>
+@font-face{font-family:D;src:url(fonts/display.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-style:italic;font-display:swap}
+@font-face{font-family:S;src:url(fonts/s-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:S;src:url(fonts/s-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:S;src:url(fonts/s-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:S;src:url(fonts/s-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--prata:#eceef0;--branco:#fff;--grafite:#15171a;--cinza:#51565e;--linha:#c9cdd2;--vermelho:#c8101a;--vinho:#7d0d16;--pad:clamp(18px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.6 S,system-ui,sans-serif;color:var(--grafite);background:var(--prata);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--vermelho);outline-offset:3px}
+.escuro :focus-visible,.pedido :focus-visible{outline-color:#fff}
+h1,h2,h3,.d{font-family:D,Impact,sans-serif;font-style:italic;font-weight:800;font-stretch:72%;line-height:.92;text-transform:uppercase;letter-spacing:-.005em}
+h2{font-size:clamp(44px,7vw,104px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:99;background:#fff;padding:10px}
+
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:28px;padding:8px var(--pad);background:rgba(236,238,240,.96);border-bottom:1px solid var(--linha)}
+header .logo img{height:56px;width:auto}
+nav{margin-left:auto;display:flex;gap:28px;font-size:15px;font-weight:600}
+nav a{text-decoration:none;border-bottom:2px solid transparent;padding:4px 0}
+nav a:hover{border-color:var(--vermelho)}
+.fone{font-size:26px;color:var(--vermelho);text-decoration:none;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 34px;background:var(--vermelho);color:#fff;border:0;cursor:pointer;text-decoration:none;font:800 24px/1 D,Impact,sans-serif;font-style:italic;font-stretch:75%;text-transform:uppercase;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:background .2s}
+.btn:hover{background:var(--vinho)}
+.btn:focus-visible{outline:none;background:var(--grafite)}
+.link{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--vermelho)}
+
+/* HERO: o avião invade o título */
+.hero{position:relative;overflow:hidden;padding:clamp(28px,5vh,60px) var(--pad) 0}
+.hero h1{font-size:clamp(66px,min(13vw,23vh),220px);font-stretch:68%;line-height:.84}
+.hero h1 span{display:block}
+.hero h1 .v{color:var(--vermelho)}
+.palco{position:relative;margin-top:-1.8vw;display:flex;justify-content:flex-end;margin-right:calc(var(--pad) * -1)}
+.palco img{width:min(67vw,1180px,128vh);height:auto;position:relative;z-index:2;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3.5%);mask-image:linear-gradient(90deg,transparent,#000 3.5%);translate:var(--x,0) 0}
+.chao{height:14px;background:var(--grafite);margin:-14px calc(var(--pad) * -1) 0;position:relative}
+.chao::after{content:"";position:absolute;inset:6px 0 auto;height:2px;background:repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 62px);background-position:var(--faixa,0) 0}
+.lado{position:absolute;left:var(--pad);bottom:52px;z-index:3;max-width:min(23vw,360px)}
+.lado p{margin-bottom:22px;font-weight:500}
+.lado .link{display:inline-block;margin-top:14px}
+
+.agora{background:var(--grafite);color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;padding:22px var(--pad);font-size:15px}
+.agora b{font-family:D;font-style:italic;font-stretch:75%;text-transform:uppercase;font-size:20px;margin-right:8px;color:#fff}
+.agora .ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff2a35;margin-right:10px;box-shadow:0 0 0 4px rgba(255,42,53,.25)}
+
+/* CARGAS */
+.cargas{background:var(--branco);padding:clamp(72px,11vw,160px) var(--pad)}
+.topo{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end;margin-bottom:clamp(48px,7vw,96px)}
+.topo p{max-width:440px;color:var(--cinza)}
+.carga{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;border-top:3px solid var(--grafite);padding-top:20px;margin-bottom:clamp(64px,9vw,130px)}
+.carga:last-child{margin-bottom:0}
+.carga h3{font-size:clamp(36px,4.6vw,68px);margin-bottom:16px}
+.carga p{color:var(--cinza)}
+.carga dl{margin-top:24px;font-size:15px}
+.carga dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--linha);padding:9px 0}
+.carga dt{color:var(--cinza)}.carga dd{font-weight:600;text-align:right}
+figure{overflow:hidden;background:#ddd}
+figure img{width:100%;height:100%;object-fit:cover}
+.a .txt{grid-column:1/5}.a figure{grid-column:5/13;aspect-ratio:971/543}
+.b figure{grid-column:1/8;grid-row:1;aspect-ratio:680/825}.b .txt{grid-column:9/13;grid-row:1;align-self:end}
+.c figure{grid-column:1/13;aspect-ratio:1170/640;margin-bottom:28px}.c figure img{object-position:center 60%}
+.c .txt{grid-column:1/13;display:grid;grid-template-columns:5fr 4fr 3fr;gap:32px;align-items:start}.c dl{margin:0}
+
+/* PRANCHA */
+.escuro{background:var(--grafite);color:#fff}
+.prancha{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);padding:clamp(72px,10vw,140px) 0 clamp(72px,10vw,140px) var(--pad);align-items:center}
+.prancha figure{aspect-ratio:1177/687;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+.passos{list-style:none;margin-top:36px;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;padding:18px 0;border-top:1px solid #3a3e45}
+.passos li::before{content:counter(p);font:800 44px/.9 D;font-style:italic;color:#ff3640}
+.passos strong{display:block}
+.passos span{color:#b9bec6;font-size:15px}
+
+/* AVALIAÇÕES */
+.vozes{padding:clamp(72px,10vw,140px) var(--pad);display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px)}
+.nota{font-size:clamp(130px,17vw,270px);color:var(--vermelho);line-height:.8;display:block}
+.vozes .base{margin-top:18px;font-weight:600}
+blockquote{border-top:1px solid var(--grafite);padding:26px 0 34px}
+blockquote p{font-size:clamp(22px,2.5vw,34px);line-height:1.3;font-weight:500}
+blockquote footer{margin-top:12px;font-size:14px;color:var(--cinza)}
+
+/* PEDIDO */
+.pedido{background:var(--vermelho);color:#fff;padding:clamp(72px,10vw,130px) var(--pad);display:grid;grid-template-columns:5fr 7fr;gap:clamp(36px,6vw,96px)}
+.pedido>div p{margin-top:22px;max-width:420px}
+.numero{display:block;font-size:clamp(46px,5.4vw,84px);margin-top:36px;text-decoration:none;white-space:nowrap}
+form{background:#fff;color:var(--grafite);padding:clamp(22px,3.5vw,44px)}
+fieldset{border:0;margin-bottom:28px}
+legend,label.t{font-weight:700;display:block;margin-bottom:10px}
+.opc{display:flex;flex-wrap:wrap;gap:8px}
+.opc label{position:relative}
+.opc input{position:absolute;opacity:0}
+.opc span{display:block;padding:11px 18px;border:2px solid var(--linha);cursor:pointer;font-weight:600;font-size:15px}
+.opc input:checked+span{background:var(--grafite);border-color:var(--grafite);color:#fff}
+.opc input:focus-visible+span{outline:3px solid var(--vermelho);outline-offset:2px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+input[type=text]{width:100%;font:inherit;padding:13px 0;border:0;border-bottom:2px solid var(--grafite);border-radius:0;background:none}
+input[type=text]:focus{border-color:var(--vermelho);outline:0;box-shadow:0 2px 0 var(--vermelho)}
+.gps{background:none;border:0;font:600 14px S;cursor:pointer;text-decoration:underline;padding:8px 0;color:var(--grafite)}
+#aviso{font-size:14px;color:var(--cinza);min-height:22px;margin-bottom:16px}
+form .btn{width:100%;justify-content:center}
+.pedido form :focus-visible{outline-color:var(--vermelho)}
+
+.base-loc{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;padding:clamp(56px,8vw,100px) var(--pad)}
+.base-loc address{font-style:normal;font-size:clamp(34px,4.4vw,64px)}
+.base-loc .ls{display:flex;gap:26px;flex-wrap:wrap}
+
+.fim{border-top:1px solid var(--linha);padding:28px var(--pad) 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--cinza)}
+.ads{font-size:12px;opacity:.85}
+
+.barra{display:none}
+.js .rev{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.js .rev.on{clip-path:inset(0)}
+.js .prancha .rev.on{clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+.js .prancha .rev{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}
+
+@media(max-width:1100px){nav{display:none}header .fone{margin-left:auto}
+.hero h1{font-size:19vw}
+.palco{margin-top:0}.palco img{width:100vw}
+.lado{position:static;max-width:520px;padding:8px 0 36px}
+.chao{order:0}}
+@media(max-width:760px){
+body{padding-bottom:64px;font-size:16px}
+header .logo img{height:46px}header .fone{font-size:21px}
+.hero{display:flex;flex-direction:column}
+.hero h1{font-size:19.4vw}
+.palco{margin:22px calc(var(--pad) * -1) 0}.palco img{width:118vw;max-width:none;margin-right:-4vw}
+.lado{order:3;padding-top:30px}
+.topo,.vozes,.pedido,.prancha{grid-template-columns:1fr}
+.carga{display:flex;flex-direction:column;gap:22px}
+.carga figure{order:-1;width:100%}.c figure{aspect-ratio:4/3;margin:0}.c .txt{display:block}.c .txt p{margin-bottom:0}.c dl{margin-top:24px}
+.prancha{padding-left:0}.prancha>div{padding:0 var(--pad)}.prancha figure{order:-1;aspect-ratio:4/3}
+.campos{grid-template-columns:1fr}
+.barra{display:grid;grid-template-columns:1fr 1.4fr;position:fixed;inset:auto 0 0;z-index:30;padding-bottom:env(safe-area-inset-bottom);background:var(--grafite)}
+.barra a{height:60px;display:grid;place-items:center;color:#fff;text-decoration:none;font:800 22px D;font-style:italic;font-stretch:75%;text-transform:uppercase}
+.barra a+a{background:var(--vermelho)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rev{clip-path:none!important;transition:none}.prancha figure{clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <a class="logo" href="#conteudo"><img src="img/logo.webp" width="609" height="394" alt="Recife Resgate"></a>
+  <nav aria-label="Principal"><a href="#cargas">Cargas que já levamos</a><a href="#prancha">A prancha</a><a href="#avaliacoes">Avaliações</a><a href="#pedido">Pedir reboque</a></nav>
+  <a class="fone d" href="tel:+5581996548254">(81) 99654-8254</a>
+</header>
+
+<main id="conteudo">
+<section class="hero">
+  <h1><span>Até avião</span><span class="v">a gente leva.</span></h1>
+  <div class="palco"><img id="caminhao" src="img/aviao-recorte.webp" width="1942" height="924" alt="Caminhão prancha vermelho da Recife Resgate transportando um pequeno avião vermelho" fetchpriority="high"></div>
+  <div class="chao" aria-hidden="true"></div>
+  <div class="lado">
+    <p>Reboque em prancha saindo do Pina, 24 horas. Para o carro que parou, a empilhadeira que precisa mudar de endereço ou a carga que não cabe em lugar nenhum.</p>
+    <a class="btn" href="https://wa.me/5581996548254?text=Ol%C3%A1!%20Preciso%20de%20um%20reboque." target="_blank" rel="noopener">Chamar no WhatsApp</a><br>
+    <a class="link" href="tel:+5581996548254">ou ligar agora</a>
+  </div>
+</section>
+
+<div class="agora">
+  <p><span class="ponto" aria-hidden="true"></span><b>Aberto 24 horas</b></p>
+  <p><b>Base</b>R. Maranhão Sobrinho, 86, Pina</p>
+  <p><b>4,6</b>no Google, 14 avaliações</p>
+</div>
+
+<section class="cargas" id="cargas">
+  <div class="topo">
+    <h2>Já subiu<br>na prancha</h2>
+    <p>Fotos de serviços feitos pelo nosso caminhão. Se a sua carga é diferente, mande uma foto pelo WhatsApp: com ela dá para avaliar tamanho, peso e acesso antes de sair.</p>
+  </div>
+  <article class="carga a">
+    <div class="txt">
+      <h3>Um avião</h3>
+      <p>Fuselagem com hélice e trem de pouso, acomodada ao longo da prancha. Carga comprida e delicada, que pede espaço e cuidado na amarração.</p>
+    </div>
+    <figure class="rev"><img src="img/aviao-patio.webp" width="971" height="543" loading="lazy" alt="Avião vermelho sobre a prancha do caminhão em um pátio"></figure>
+  </article>
+  <article class="carga b">
+    <figure class="rev"><img src="img/empilhadeira.webp" width="680" height="825" loading="lazy" alt="Empilhadeira presa com cintas em cima da prancha"></figure>
+    <div class="txt">
+      <h3>Empilhadeira</h3>
+      <p>Máquina pesada, alta e de roda pequena. Vai com os garfos apoiados no piso da prancha e cintas puxando dos lados.</p>
+      <dl><div><dt>Bom para</dt><dd>mudança de galpão, ida à manutenção, entrega</dd></div></dl>
+    </div>
+  </article>
+  <article class="carga c">
+    <figure class="rev"><img src="img/gerador-noite.webp" width="1170" height="702" loading="lazy" alt="Caminhão carregado com equipamento industrial sobre rodas, à noite, dentro de uma fábrica"></figure>
+    <div class="txt">
+      <h3>Equipamento dentro da fábrica</h3>
+      <p>Conjunto industrial sobre rodas, retirado de dentro de uma planta em operação, à noite.</p>
+      <dl><div><dt>Onde</dt><dd>área industrial</dd></div><div><dt>Quando</dt><dd>à noite</dd></div></dl>
+    </div>
+  </article>
+</section>
+
+<section class="escuro prancha" id="prancha">
+  <div>
+    <h2>A prancha desce até o chão</h2>
+    <ol class="passos">
+      <li><div><strong>A plataforma inclina</strong><span>Ela recua e encosta no piso, formando a rampa.</span></div></li>
+      <li><div><strong>A carga sobe</strong><span>O veículo ou a máquina é puxado para cima da plataforma.</span></div></li>
+      <li><div><strong>Nivela e amarra</strong><span>A prancha volta para a posição e a carga é presa antes de sair.</span></div></li>
+    </ol>
+  </div>
+  <figure class="rev"><img src="img/prancha-inclinada.webp" width="1177" height="687" loading="lazy" alt="Prancha do caminhão inclinada até o chão enquanto um equipamento é carregado"></figure>
+</section>
+
+<section class="vozes" id="avaliacoes">
+  <div>
+    <h2 class="nota">4,6</h2>
+    <p class="base">Nota no Google, com 14 avaliações.</p>
+    <p><a class="link" href="https://www.google.com/maps/search/?api=1&query=Recife+Resgate+Reboque+Pina+Recife" target="_blank" rel="noopener">Ler todas no Google</a></p>
+  </div>
+  <div>
+    <blockquote><p>“Contato inicial com Jonatas, muito atencioso… Sr. Domingos, sem palavras!!”</p><footer>Gustavo Michelin, no Google</footer></blockquote>
+    <blockquote><p>“Excelente atendimento e super prestativos, e o principal, são de confiança!!”</p><footer>giselle miguel, no Google</footer></blockquote>
+    <blockquote><p>“Um excelente serviço prestado, muito rápidos no atendimento, recomendo.”</p><footer>Avaliação no Google</footer></blockquote>
+  </div>
+</section>
+
+<section class="pedido" id="pedido">
+  <div>
+    <h2>O que vai na prancha?</h2>
+    <p>Preencha o que souber. A mensagem abre pronta no WhatsApp, e você confere antes de enviar. Peça o valor e a previsão de chegada na conversa.</p>
+    <a class="numero d" href="tel:+5581996548254">99654-8254</a>
+    <span>DDD 81 · ligação direta</span>
+  </div>
+  <form id="f">
+    <fieldset><legend>Carga</legend><div class="opc">
+      <label><input type="radio" name="carga" value="Carro" checked><span>Carro</span></label>
+      <label><input type="radio" name="carga" value="Empilhadeira"><span>Empilhadeira</span></label>
+      <label><input type="radio" name="carga" value="Máquina ou equipamento"><span>Máquina ou equipamento</span></label>
+      <label><input type="radio" name="carga" value="Outra carga"><span>Outra</span></label>
+    </div></fieldset>
+    <div class="campos">
+      <div><label class="t" for="de">Onde está</label><input type="text" id="de" autocomplete="street-address" placeholder="Rua, bairro ou referência"><button type="button" class="gps" id="gps">Usar minha localização</button></div>
+      <div><label class="t" for="para">Para onde vai</label><input type="text" id="para" placeholder="Oficina, casa, empresa"></div>
+    </div>
+    <label class="t" for="obs">O que aconteceu ou detalhes</label><input type="text" id="obs" placeholder="Ex.: não liga, está em garagem baixa">
+    <p id="aviso" role="status"></p>
+    <button class="btn" type="submit">Abrir no WhatsApp</button>
+  </form>
+</section>
+
+<section class="base-loc">
+  <address class="d">R. Maranhão Sobrinho, 86<br>Pina, Recife - PE<br>51110-270</address>
+  <div class="ls">
+    <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=R.+Maranh%C3%A3o+Sobrinho,+86,+Pina,+Recife+-+PE,+51110-270" target="_blank" rel="noopener">Traçar rota</a>
+    <a class="link" href="https://instagram.com/reciferesgatereboque" target="_blank" rel="noopener">@reciferesgatereboque</a>
+  </div>
+</section>
+</main>
+
+<footer class="fim">
+  <p>Recife Resgate Reboque · Aberto 24 horas</p>
+  <p class="ads">Site por ADS — Agência Digital &amp; Sites</p>
+</footer>
+
+<div class="barra"><a href="tel:+5581996548254">Ligar</a><a href="https://wa.me/5581996548254?text=Ol%C3%A1!%20Preciso%20de%20um%20reboque." target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+(()=>{
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!calmo&&'IntersectionObserver'in window){
+  document.documentElement.classList.add('js');
+  // observa o pai: um elemento totalmente recortado não conta como visível
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.rev').forEach(r=>r.classList.add('on'));io.unobserve(e.target)}}),{threshold:.2});
+  new Set([...document.querySelectorAll('.rev')].map(r=>r.parentElement)).forEach(p=>io.observe(p));
+  const c=document.getElementById('caminhao'),chao=document.querySelector('.chao');
+  c.animate([{transform:'translateX(60%)'},{transform:'none'}],{duration:1300,easing:'cubic-bezier(.16,.8,.24,1)'});
+  // ao rolar, o caminhão segue viagem (sai pela esquerda)
+  let t;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;const y=Math.min(scrollY,1200);c.style.setProperty('--x',(-y*.16)+'px');chao.style.setProperty('--faixa',(y*.5)+'px')})},{passive:true});
+}
+const $=id=>document.getElementById(id);let local='';
+$('gps').onclick=()=>{
+  const a=$('aviso');
+  if(!navigator.geolocation){a.textContent='Seu navegador não informa a localização. Digite o endereço.';return}
+  a.textContent='Buscando sua localização…';
+  navigator.geolocation.getCurrentPosition(p=>{local=`https://maps.google.com/?q=${p.coords.latitude},${p.coords.longitude}`;a.textContent='Localização anexada à mensagem.'},()=>{a.textContent='Não foi possível pegar a localização. Digite o endereço.'},{timeout:10000});
+};
+$('f').onsubmit=e=>{
+  e.preventDefault();
+  const l=['Olá! Preciso de um reboque.','Carga: '+new FormData(e.target).get('carga')];
+  if($('de').value.trim())l.push('Onde está: '+$('de').value.trim());
+  if(local)l.push('Localização: '+local);
+  if($('para').value.trim())l.push('Para onde vai: '+$('para').value.trim());
+  if($('obs').value.trim())l.push('Detalhes: '+$('obs').value.trim());
+  open('https://wa.me/5581996548254?text='+encodeURIComponent(l.join('\n')),'_blank','noopener');
+};
+})();
+</script>
+</body>
+</html>
